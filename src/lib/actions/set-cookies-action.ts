@@ -1,0 +1,8 @@
+"use server";
+
+import { cookies } from "next/headers";
+
+export async function setCookies(key: string, value: string) {
+  const { set } = await cookies();
+  set(key, value);
+}
